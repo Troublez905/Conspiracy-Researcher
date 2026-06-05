@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans+Condensed:wght@600;700&family=Manrope:wght@400;600;700;800&display=swap');
+
+:root {
+  --bg: #090b0b;
+  --panel: #111514;
+  --line: #303837;
+  --text: #d5d1c5;
+  --text-strong: #fff6dd;
+  --muted: #8f988f;
+  --amber: #ddb254;
+  --red: #ee4b40;
+  --cyan: #70d7d0;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
+  --display: 'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif;
+  --body: 'Manrope', 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', Consolas, monospace;
+
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+  background:
+    linear-gradient(rgba(112, 215, 208, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(112, 215, 208, 0.028) 1px, transparent 1px),
+    var(--bg);
+  background-size: 38px 38px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  transition: border-color 160ms ease, background 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+::selection {
+  background: rgba(221, 178, 84, 0.35);
+}
